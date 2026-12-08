@@ -2,6 +2,8 @@
 
 ## National Media
 
+- [The Globe and Mail (2026, December 8): What business owners can do against inevitable AI cyberattacks](https://www.theglobeandmail.com/business/article-what-business-owners-can-do-against-inevitable-ai-cyberattacks/)
+
 - [CBC National (2024, October 25): Struggling to remember a password?](https://www.cbc.ca/listen/live-radio/1-90-columnists-from-cbc-radio/clip/16104066-struggling-remember-password)
 
 - [CBC National (2024, August 28): Cookies? To accept or not to accept, that's the question](https://www.cbc.ca/listen/live-radio/1-90-columnists-from-cbc-radio/clip/16090776-cookies-to-accept-accept-question)
