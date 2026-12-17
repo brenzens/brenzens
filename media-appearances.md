@@ -2,6 +2,8 @@
 
 ## National Media
 
+- [CBC News (2026, December 17): Why experts recommend password managers to shield against cyberattacks](https://www.cbc.ca/news/canada/why-should-you-use-a-password-manager-9.7464753)
+
 - [The Globe and Mail (2026, December 8): What business owners can do against inevitable AI cyberattacks](https://www.theglobeandmail.com/business/article-what-business-owners-can-do-against-inevitable-ai-cyberattacks/)
 
 - [CBC National (2024, October 25): Struggling to remember a password?](https://www.cbc.ca/listen/live-radio/1-90-columnists-from-cbc-radio/clip/16104066-struggling-remember-password)
