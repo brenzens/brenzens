@@ -4,6 +4,8 @@
 
 ## 2026
 
+- **Guest** - Klarenbach Research (December 21, 2026) - *[Cybersecurity & AI For Modern Farms: How to Protect Your Operation (with Brennen Schmidt)](https://youtu.be/6HNogIOXi4Y?si=)*
+
 - **Facilitator** — CPA Prince Edward Island (November 18, 2026) — *Copilot for CPAs: From Curiosity to Capability*
 
 - **Facilitator** — Federated Co-operatives Limited (FCL) Leaders Conference, Winnipeg, MB (November 7, 2026) — *Cyber and AI: A Board-Level Overview for Effective Cyber Governance*
